@@ -1,6 +1,6 @@
 # ICEBERG – Automated CVE Intelligence
 
-**Run Time (UTC):** 2026-12-17 05:33:30
+**Run Time (UTC):** 2026-12-17 12:47:24
 
 ## 🚨 Newly Added KEV Vulnerabilities
 
