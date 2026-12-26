@@ -1,6 +1,6 @@
 # ICEBERG – Automated CVE Intelligence
 
-**Run Time (UTC):** 2026-12-26 12:47:36
+**Run Time (UTC):** 2026-12-26 21:38:01
 
 ## 🚨 Newly Added KEV Vulnerabilities
 
@@ -12,6 +12,16 @@ No newly added KEV vulnerabilities today.
 
 | CVE | Severity | Vendor | Product | CVSS | Status |
 |---|---|---|---|---|---|
+| CVE-2026-137492 | HIGH | Unknown | Unknown | 8.8 | UPDATED |
+| CVE-2026-149959 | HIGH | Unknown | Unknown | 8.3 | UPDATED |
+| CVE-2026-149967 | CRITICAL | Unknown | Unknown | 9.6 | UPDATED |
+| CVE-2026-155354 | HIGH | Unknown | Unknown | 8.1 | UPDATED |
+| CVE-2026-155360 | HIGH | Unknown | Unknown | 7.1 | UPDATED |
+| CVE-2026-156302 | HIGH | Unknown | Unknown | 8.7 | UPDATED |
+| CVE-2026-156555 | HIGH | Unknown | Unknown | 8.1 | UPDATED |
+| CVE-2026-156577 | CRITICAL | Unknown | Unknown | 9.8 | UPDATED |
+| CVE-2026-159651 | HIGH | Unknown | Unknown | 7.0 | UPDATED |
+| CVE-2026-159640 | CRITICAL | Unknown | Unknown | 9.9 | UPDATED |
 | CVE-2026-152581 | HIGH | Unknown | Unknown | 7.1 | UPDATED |
 | CVE-2026-150978 | HIGH | Unknown | Unknown | 7.1 | UPDATED |
 | CVE-2026-152474 | HIGH | Unknown | Unknown | 7.1 | UPDATED |
@@ -82,6 +92,36 @@ No newly added KEV vulnerabilities today.
 | CVE-2026-160189 | CRITICAL | Unknown | Unknown | 9.1 | NEW |
 | CVE-2026-160190 | CRITICAL | Unknown | Unknown | 9.4 | NEW |
 | CVE-2026-160191 | CRITICAL | Unknown | Unknown | 9.8 | NEW |
+| CVE-2026-159325 | HIGH | Unknown | Unknown | 8.8 | NEW |
+| CVE-2026-160203 | HIGH | Unknown | Unknown | 8.8 | NEW |
+| CVE-2026-160204 | HIGH | Unknown | Unknown | 7.8 | NEW |
+| CVE-2026-160205 | CRITICAL | Unknown | Unknown | 9.8 | NEW |
+| CVE-2023-54430 | HIGH | Unknown | Unknown | 7.4 | NEW |
+| CVE-2026-160076 | HIGH | Unknown | Unknown | 7.3 | NEW |
+| CVE-2026-160206 | HIGH | Unknown | Unknown | 8.8 | NEW |
+| CVE-2026-160207 | HIGH | Unknown | Unknown | 8.5 | NEW |
+| CVE-2026-160211 | HIGH | Unknown | Unknown | 7.5 | NEW |
+| CVE-2026-160212 | HIGH | Unknown | Unknown | 7.4 | NEW |
+| CVE-2026-160214 | HIGH | Unknown | Unknown | 7.5 | NEW |
+| CVE-2026-160219 | HIGH | Unknown | Unknown | 7.7 | NEW |
+| CVE-2026-160220 | HIGH | Unknown | Unknown | 7.5 | NEW |
+| CVE-2026-160221 | HIGH | Unknown | Unknown | 7.8 | NEW |
+| CVE-2026-160222 | CRITICAL | Unknown | Unknown | 9.8 | NEW |
+| CVE-2026-160224 | HIGH | Unknown | Unknown | 7.8 | NEW |
+| CVE-2026-160225 | HIGH | Unknown | Unknown | 7.8 | NEW |
+| CVE-2026-160226 | HIGH | Unknown | Unknown | 7.8 | NEW |
+| CVE-2026-160227 | CRITICAL | Unknown | Unknown | 9.8 | NEW |
+| CVE-2026-160230 | HIGH | Unknown | Unknown | 7.2 | NEW |
+| CVE-2026-160231 | HIGH | Unknown | Unknown | 8.2 | NEW |
+| CVE-2026-160235 | CRITICAL | Unknown | Unknown | 9.8 | NEW |
+| CVE-2026-160237 | HIGH | Unknown | Unknown | 8.2 | NEW |
+| CVE-2026-160238 | HIGH | Unknown | Unknown | 7.5 | NEW |
+| CVE-2026-160239 | HIGH | Unknown | Unknown | 8.8 | NEW |
+| CVE-2026-160240 | HIGH | Unknown | Unknown | 7.2 | NEW |
+| CVE-2026-160078 | HIGH | Unknown | Unknown | 7.3 | NEW |
+| CVE-2026-160330 | HIGH | Unknown | Unknown | 7.1 | NEW |
+| CVE-2026-160332 | HIGH | Unknown | Unknown | 7.5 | NEW |
+| CVE-2026-160333 | HIGH | Unknown | Unknown | 8.3 | NEW |
 
 ---
 
