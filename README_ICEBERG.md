@@ -1,6 +1,6 @@
 # ICEBERG – Automated CVE Intelligence
 
-**Run Time (UTC):** 2027-01-02 05:47:50
+**Run Time (UTC):** 2027-01-02 13:26:27
 
 ## 🚨 Newly Added KEV Vulnerabilities
 
@@ -23,6 +23,10 @@ No newly added KEV vulnerabilities today.
 | CVE-2026-163808 | HIGH | Unknown | Unknown | 7.3 | NEW |
 | CVE-2026-163811 | HIGH | Unknown | Unknown | 7.3 | NEW |
 | CVE-2026-163999 | HIGH | Unknown | Unknown | 7.1 | NEW |
+| CVE-2026-163814 | CRITICAL | Unknown | Unknown | 9.9 | NEW |
+| CVE-2026-163815 | CRITICAL | Unknown | Unknown | 9.9 | NEW |
+| CVE-2026-163816 | HIGH | Unknown | Unknown | 7.5 | NEW |
+| CVE-2026-164012 | HIGH | Unknown | Unknown | 7.5 | NEW |
 
 ---
 
